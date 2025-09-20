@@ -1,0 +1,63 @@
+:root{
+  --bg: #ffffff;
+  --text: #111316;
+  --muted: #666f76;
+  --accent: #0b76ef;
+  --max: 1100px;
+  --container-pad: 24px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+.container{max-width:var(--max);margin:0 auto;padding:48px var(--container-pad)}
+.container.narrow{max-width:900px}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:600;text-decoration:none;color:var(--text)}
+.nav a{margin-left:20px;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--text)}
+.nav-toggle{display:none;background:none;border:0;font-size:20px}
+
+.hero{display:flex;gap:28px;align-items:center}
+.headshot{width:180px;height:180px;border-radius:12px;flex:0 0 180px;object-fit:cover}
+.hero-copy h1{margin:0 0 8px;font-size:32px}
+.lead{color:var(--muted);max-width:620px}
+.btn{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none}
+.btn.ghost{background:transparent;border:1px solid #e6eefb;color:var(--accent)}
+
+.small{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.expertise{margin-top:36px}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skills-grid h3{margin:0 0 6px}
+
+.about-teaser{margin-top:36px}
+
+.site-footer{border-top:1px solid #f0f2f4;margin-top:48px;padding:36px 0}
+.footer-inner{display:flex;gap:40px;align-items:flex-start;justify-content:space-between}
+.contact{flex:1}
+.contact input,.contact textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e7eaec;margin-top:8px}
+.form-actions{display:flex;align-items:center;gap:12px;margin-top:10px}
+.muted{color:var(--muted)}
+.sr{position:absolute;left:-9999px}
+.contact-info{width:220px;color:var(--muted)}
+
+.who .muted{margin:0}
+.who h1{margin:6px 0 20px;font-size:36px}
+
+.resume-frame iframe{width:100%;height:80vh;border-radius:8px;border:1px solid #eaecef}
+.actions-row{display:flex;gap:12px;margin-bottom:16px}
+
+/* Responsive */
+@media (max-width:800px){
+  .hero{flex-direction:column;align-items:flex-start}
+  .headshot{width:140px;height:140px}
+  .skills-grid{grid-template-columns:1fr}
+  .footer-inner{flex-direction:column}
+  .nav{display:none}
+  .nav-toggle{display:block}
+}
+
+@media (max-width:480px){
+  .container{padding:24px}
+  .brand{font-size:16px}
+}

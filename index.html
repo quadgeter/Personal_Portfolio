@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>John Geter — Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1><a class="brand" href="index.html">John Geter</a></h1>
+      <nav class="nav" id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="assets/headshot.jpg" alt="Headshot — John Geter" class="headshot" />
+      <div class="hero-copy">
+        <h1>Hi — I'm John.</h1>
+        <p class="lead">I build thoughtful software and reliable systems. I enjoy turning ambiguity into clear, working solutions — from web apps to mobile experiences.</p>
+        <p><a class="btn" href="about.html">Learn more</a></p>
+      </div>
+    </section>
+
+    <section class="expertise">
+      <h2 class="small">My expertise</h2>
+      <div class="skills-grid">
+        <div>
+          <h3>Programming</h3>
+          <p>Python · Kotlin · C++ · JavaScript</p>
+        </div>
+        <div>
+          <h3>Frameworks / Tools</h3>
+          <p>Git · React · Jetpack Compose · Django · Flask · Docker · XCode · Linux · SQL · MongoDB</p>
+        </div>
+        <div>
+          <h3>Other</h3>
+          <p>Problem Solving · System Design · Communication · Collaboration</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-teaser">
+      <h2>About</h2>
+      <p>I’m from Charlotte, NC. I like building clear software and growing ideas into products. <a href="about.html">Read more about my journey →</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h3>Contact</h3>
+        <form id="contact-form">
+          <label>
+            <span class="sr">Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span class="sr">Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span class="sr">Message</span>
+            <textarea name="message" placeholder="Message" rows="4" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send</button>
+            <span id="contact-result" class="muted"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <p>Phone: <a href="tel:+17047262864">704‑726‑2864</a></p>
+        <p>Email: <a href="mailto:jrgeter@aggies.ncat.edu">jrgeter@aggies.ncat.edu</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

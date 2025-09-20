@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — John Geter</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">John Geter</a>
+      <nav class="nav" id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle-3" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <section class="resume-actions">
+      <div class="actions-row">
+        <a class="btn" href="assets/John_Geter_Resume.pdf" download>Download PDF</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/john-geter-iv-157599250/" target="_blank" rel="noopener">View on LinkedIn</a>
+      </div>
+    </section>
+
+    <section class="resume-frame">
+      <!-- Append PDF viewer parameters to suppress toolbar in many browsers/pdf viewers -->
+      <iframe src="assets/John_Geter_Resume.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Resume" frameborder="0"></iframe>
+      <p class="muted" style="margin-top:12px;font-size:14px">If the PDF controls still appear, try downloading the PDF or opening it in a dedicated viewer: <a href="assets/John_Geter_Resume.pdf" download>Download</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h3>Contact</h3>
+        <form id="contact-form-3">
+          <label>
+            <span class="sr">Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span class="sr">Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span class="sr">Message</span>
+            <textarea name="message" placeholder="Message" rows="4" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send</button>
+            <span id="contact-result-3" class="muted"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <p>Phone: <a href="tel:+17047262864">704‑726‑2864</a></p>
+        <p>Email: <a href="mailto:jrgeter@aggies.ncat.edu">jrgeter@aggies.ncat.edu</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/john-geter-iv-157599250/" target="_blank" rel="noopener">john-geter-iv</a></p>
+        </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
